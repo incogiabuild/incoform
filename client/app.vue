@@ -77,7 +77,7 @@ useOpnSeoMeta({
     : 'Free Form Builder with Unlimited Submissions',
   description: () => isPublicSitePage.value
     ? publicCopy('buildBeautifulOnlineFormsWithOpnformCreate')
-    : 'Build beautiful, powerful forms for free with OpnForm. Unlimited submissions, rich features, and seamless integrations — fully open-source and easy to use.',
+    : 'Build beautiful, powerful forms for free with IncoForm. Unlimited submissions, rich features, and seamless integrations — fully open-source and easy to use.',
   ogImage: "/img/social-preview.jpg",
   robots: () => {
     return config.public.env === "production" ? null : "noindex, nofollow"
@@ -86,7 +86,7 @@ useOpnSeoMeta({
 
 useHead({
   titleTemplate: (titleChunk) => {
-    return titleChunk ? `${titleChunk} - OpnForm` : "OpnForm"
+    return titleChunk ? `${titleChunk} - IncoForm` : "IncoForm"
   },
   meta: [
     {

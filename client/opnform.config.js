@@ -1,13 +1,13 @@
 export default {
-  app_ame: "OpnForm",
+  app_ame: "IncoForm",
   locale: "en",
   locales: { en: "EN" },
   githubAuth: null,
   notion: { worker: "https://notion-forms-worker.notionforms.workers.dev/v1" },
   links: {
     help_url: "https://help.opnform.com",
-    github_url: "https://github.com/OpnForm/OpnForm",
-    github_forum_url: "https://github.com/OpnForm/OpnForm/discussions",
+    github_url: "https://github.com/incogiabuild/incoform",
+    github_forum_url: "https://github.com/incogiabuild/incoform/discussions",
     discord: "https://discord.gg/YTSjU2a9TS",
     twitter: "https://twitter.com/OpnForm",
     zapier_integration:

@@ -2,7 +2,7 @@
   <UButton
     :to="targetLink"
     color="form"
-    :label="props.label ?? `${$t('forms.powered_by')} OpnForm`"
+    :label="props.label ?? `${$t('forms.powered_by')} Incogia Build`"
     trailing-icon="i-heroicons-arrow-up-right-20-solid"
     class="hover:no-underline hover:bg-form active:bg-form hover:shadow-lg hover:scale-105 transition-all powered-by-button"
     :class="appearanceClass"
@@ -31,7 +31,7 @@ const props = defineProps({
 
 const targetLink = computed(() => {
   return (
-    "https://opnform.com?utm_source=" +
+    "https://github.com/incogiabuild/incoform?utm_source=" +
     props.source +
     "&utm_content=powered_by_btn"
   )

@@ -20,8 +20,8 @@ return [
     'user' => 'No podemos encontrar ningún usuario con ese correo electrónico.',
 
     'sent_if_exists' => 'Si existe una cuenta con esa dirección, recibirás un enlace para restablecer la contraseña.',
-    'reset_mail_subject' => 'Restablece tu contraseña de OpnForm',
-    'reset_mail_intro' => 'Hemos recibido una solicitud para restablecer tu contraseña de OpnForm.',
+    'reset_mail_subject' => 'Restablece tu contraseña de IncoForm',
+    'reset_mail_intro' => 'Hemos recibido una solicitud para restablecer tu contraseña de IncoForm.',
     'reset_mail_action' => 'Restablecer contraseña',
     'reset_mail_outro' => 'Si no solicitaste el cambio, puedes ignorar este correo.',
 ];
