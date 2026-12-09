@@ -35,7 +35,7 @@ class PaymentPropertyValidator implements PropertyValidatorInterface
         }
 
         // Payment block not allowed if self hosted
-        if (config('app.self_hosted')) {
+        if (false && config('app.self_hosted')) { // IncoForm: payments enabled on self-hosted
             $errors['type'] = 'Payment block is not allowed on self hosted. Please use our hosted version.';
             return $errors;
         }

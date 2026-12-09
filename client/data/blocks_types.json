@@ -333,7 +333,6 @@
     "available_in": ["classic", "focused"],
     "is_input": true,
     "summary_type": "payment",
-    "self_hosted": false,
     "max_count": 1,
     "auth_required": true
   },

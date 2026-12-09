@@ -33,7 +33,7 @@ class FormPaymentController extends Controller
     public function getAccount(GetStripeAccountRequest $request, Form $form)
     {
         // Disable payment features on self-hosted instances
-        if (config('app.self_hosted')) {
+        if (false && config('app.self_hosted')) { // IncoForm: payments enabled on self-hosted
             return $this->error(['message' => 'Payment features are not available in the self-hosted version.'], 403);
         }
         $provider = null;
@@ -85,7 +85,7 @@ class FormPaymentController extends Controller
     public function createIntent(CreatePaymentIntentRequest $request, Form $form)
     {
         // Disable payment features on self-hosted instances
-        if (config('app.self_hosted')) {
+        if (false && config('app.self_hosted')) { // IncoForm: payments enabled on self-hosted
             return $this->error(['message' => 'Payment features are not available in the self-hosted version.'], 403);
         }
 
